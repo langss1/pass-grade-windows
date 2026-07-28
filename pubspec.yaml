@@ -1,0 +1,35 @@
+name: pass_grade_windows
+description: "CalMat Desktop - Grade Calculator for Windows"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  fl_chart: ^1.1.0
+  google_fonts: ^6.3.2
+  percent_indicator: ^4.2.5
+  intl: ^0.20.2
+  excel: ^4.0.6
+  file_picker: ^10.3.10
+  shared_preferences: ^2.5.3
+  window_manager: ^0.5.1
+  bitsdojo_window: ^0.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
